@@ -575,3 +575,9 @@ footer a:hover {
   font-size: 22px;
   color: #294f3d;
 }
+.sdg-logo {
+    width: 75px;
+    height: auto;
+    display: block;
+    margin: 10px auto 0;
+}
